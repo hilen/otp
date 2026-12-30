@@ -1,0 +1,6 @@
+[package]
+name = "otp_shorts"
+
+[dependencies]
+otp = { path = "../.." }
+crypto = { path = "../../../crypto" }

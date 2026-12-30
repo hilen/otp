@@ -1,0 +1,12 @@
+main {
+    key = "12345678901234567890".bytes
+    if otp.hotp(key, 0, 6)? != "755224" {
+        exit(1)
+    }
+    if otp.totp(crypto.base32(key), 59, 30, 8)? != "94287082" {
+        exit(1)
+    }
+    if not otp.provision("Company", "test user", "MZXW6")?.contains("test%20user") {
+        exit(1)
+    }
+}
