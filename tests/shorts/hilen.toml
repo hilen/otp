@@ -2,5 +2,5 @@
 name = "otp_shorts"
 
 [dependencies]
-otp = { path = "../.." }
-crypto = { path = "../../../crypto" }
+otp = "0.1.5"
+crypto = "1.1.6"
